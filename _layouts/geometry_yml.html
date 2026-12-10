@@ -10,10 +10,20 @@
   {% include menu.html %}
   <main class="container-fluid">
     <div class="scene-workspace">
-      <geometry-yml-editor></geometry-yml-editor>
+      <geometry-yml-editor
+        src="models/example1.yml"
+        typewriter>
+      </geometry-yml-editor>
       <idf-viewer id="building" src=""></idf-viewer>
     </div>
   </main>
   <obm-site-footer></obm-site-footer>
 </body>
 </html>
+<script>
+  customElements.whenDefined('geometry-yml-editor').then(() => {
+    document
+      .querySelector('geometry-yml-editor')
+      .loadDefaultModel();
+  });
+</script>

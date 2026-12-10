@@ -4,4 +4,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/lib/d3.v6.min.js"></script>
 <link rel="stylesheet" href="/lib/css/shared.css">
+<script>
+    window.OBM_CONFIG = {
+        url: {{ site.url | jsonify }},
+        baseUrl: {{ site.baseurl | jsonify }}
+    };
+</script>
 <script type="module" src="/lib/modules/components/obm-navigation.js"></script>

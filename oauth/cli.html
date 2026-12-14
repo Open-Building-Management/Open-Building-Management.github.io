@@ -24,7 +24,7 @@
       `<span class="${className}">[${status}]</span> ${message}`;
 
     function showError(error) {
-      terminal.innerHTML += "\\n" + line("ERR ", `${t("error")} : ${error.message}`, "error");
+      terminal.textContent += "\n[ERR ] " + t("error") + " : " + error.message;
       if (window.opener && !window.opener.closed) {
         window.opener.postMessage({
           type: "obm-oauth-result",
@@ -38,7 +38,7 @@
       line(" OK ", t("oauth.cli_init")),
       line(" OK ", t("oauth.cli_pkce")),
       line("....", t("oauth.cli_waiting"), "wait")
-    ].join("\\n");
+    ].join("\n");
 
     try {
       const authorizationUrl = await prepareOAuthLogin();
@@ -47,7 +47,7 @@
         line(" OK ", t("oauth.cli_pkce")),
         line(" OK ", t("oauth.cli_prepared")),
         line("....", t("oauth.cli_waiting"), "wait")
-      ].join("\\n");
+      ].join("\n");
       window.location.replace(authorizationUrl);
     } catch (error) {
       showError(error);

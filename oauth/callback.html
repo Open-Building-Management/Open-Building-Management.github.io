@@ -3,40 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Callback OAuth — OBM</title>
+  <title>OBM — GitHub authentication</title>
+  <link rel="stylesheet" href="./cli.css">
 </head>
 <body>
-  <h1 data-i18n="oauth.github_feedback">Retour de GitHub</h1>
-
-  <pre id="status" data-i18n="oauth.ongoing_process">Traitement en cours...</pre>
+  <main>
+    <header>OBM / AUTHENTICATION</header>
+    <pre id="terminal" aria-live="polite"></pre>
+    <footer id="footer">OBM Workflow Launcher</footer>
+  </main>
 
   <script type="module">
     import { completeOAuth } from "../lib/modules/obm-oauth.js";
-    import { t, applyLocale, getLocale } from "../lib/modules/locales/locales.js";
+    import { t, applyLocale } from "../lib/modules/locales/locales.js";
+
     applyLocale();
 
-    const statusElement = document.querySelector("#status");
+    const terminal = document.querySelector("#terminal");
+    const line = (status, message, className = "ok") =>
+      `<span class="${className}">[${status}]</span> ${message}`;
 
-    function show(message) {
-      statusElement.textContent = message;
+    function notifyParent(payload) {
+      if (window.opener && !window.opener.closed) {
+        window.opener.postMessage({
+          type: "obm-oauth-result",
+          ...payload
+        }, window.location.origin);
+      }
     }
 
-    completeOAuth()
-      .then(user => {
-        const expiration = user.expires_at
-          ? new Date(user.expires_at).toLocaleString(getLocale())
-          : t("oauth.unknown");
+    function showError(error) {
+      terminal.textContent = [
+        "[ OK ] " + t("oauth.cli_init"),
+        "[ OK ] " + t("oauth.cli_pkce"),
+        "[ OK ] " + t("oauth.cli_prepared"),
+        "[ OK ] " + t("oauth.cli_received"),
+        "[ERR ] " + t("error") + " : " + error.message
+      ].join("\n");
+      terminal.classList.add("error");
+      notifyParent({ success: false, error: error.message });
+      document.querySelector("#footer").textContent = t("oauth.cli_close_manually");
+    }
 
-        show(
-          `${t("oauth.authenticated")} \n\n` +
-          `${t("oauth.github_account")} : ${user.github_login}\n` +
-          `${t("oauth.identifier")} : ${user.github_id}\n\n` +
-          `${t("oauth.token_expiry")} : ${expiration}`
-        );
-      })
-      .catch(error => {
-        show(`${t("error")} : ${error.message}`);
+    terminal.innerHTML = [
+      line(" OK ", t("oauth.cli_init")),
+      line(" OK ", t("oauth.cli_pkce")),
+      line(" OK ", t("oauth.cli_prepared")),
+      line(" OK ", t("oauth.cli_received")),
+      line("....", t("oauth.cli_exchange"), "wait"),
+      line("    ", t("oauth.cli_session")),
+      line("    ", t("oauth.cli_verify"))
+    ].join("\n");
+
+    try {
+      const user = await completeOAuth();
+      terminal.innerHTML = [
+        line(" OK ", t("oauth.cli_init")),
+        line(" OK ", t("oauth.cli_pkce")),
+        line(" OK ", t("oauth.cli_prepared")),
+        line(" OK ", t("oauth.cli_received")),
+        line(" OK ", t("oauth.cli_exchange")),
+        line(" OK ", t("oauth.cli_session")),
+        line(" OK ", t("oauth.cli_verify")),
+        "",
+        line(" OK ", t("oauth.cli_success")),
+        t("oauth.cli_welcome") + " " + user.github_login
+      ].join("\n");
+
+      notifyParent({
+        success: true,
+        sessionId: user.session_id,
+        user: {
+          github_login: user.github_login,
+          github_id: user.github_id || null,
+          avatar_url: user.avatar_url || user.github_avatar_url || null
+        }
       });
+
+      document.querySelector("#footer").textContent = t("oauth.cli_closing");
+      window.setTimeout(() => window.close(), 1800);
+    } catch (error) {
+      showError(error);
+    }
   </script>
 </body>
 </html>

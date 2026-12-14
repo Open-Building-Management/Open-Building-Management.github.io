@@ -20,8 +20,16 @@
     applyLocale();
 
     const terminal = document.querySelector("#terminal");
+    const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    }[char]));
+
     const line = (status, message, className = "ok") =>
-      `<span class="${className}">[${status}]</span> ${message}`;
+      `<span class="${className}">[${status}]</span> ${escapeHtml(message)}`;
 
     function notifyParent(payload) {
       if (window.opener && !window.opener.closed) {
@@ -67,7 +75,7 @@
         line(" OK ", t("oauth.cli_verify")),
         "",
         line(" OK ", t("oauth.cli_success")),
-        t("oauth.cli_welcome") + " " + user.github_login
+        escapeHtml(t("oauth.cli_welcome") + " " + user.github_login)
       ].join("\n");
 
       notifyParent({

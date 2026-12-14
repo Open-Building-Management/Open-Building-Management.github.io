@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test OAuth GitHub — OBM</title>
+</head>
+<body>
+  <h1>Test OAuth GitHub</h1>
+
+  <p>
+    Cette page teste l'autorisation GitHub avec PKCE
+    et le Worker Cloudflare d'OBM.
+  </p>
+
+  <button id="authorize">Autoriser avec GitHub</button>
+
+  <pre id="status">En attente...</pre>
+
+  <script type="module">
+    import { login } from "../lib/modules/obm-oauth.js";
+
+    const statusElement = document.querySelector("#status");
+
+    document
+      .querySelector("#authorize")
+      .addEventListener("click", () => {
+        login().catch(error => {
+          statusElement.textContent =
+            `Erreur : ${error.message}`;
+        });
+      });
+  </script>
+</body>
+</html>

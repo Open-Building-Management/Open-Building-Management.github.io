@@ -6,12 +6,14 @@
   <title>Callback OAuth — OBM</title>
 </head>
 <body>
-  <h1>Retour de GitHub</h1>
+  <h1 data-i18n="oauth.github_feedback">Retour de GitHub</h1>
 
-  <pre id="status">Traitement en cours...</pre>
+  <pre id="status" data-i18n="oauth.ongoing_process">Traitement en cours...</pre>
 
   <script type="module">
     import { completeOAuth } from "../lib/modules/obm-oauth.js";
+    import { t, applyLocale } from "../lib/modules/locales/locales.js";
+    applyLocale();
 
     const statusElement = document.querySelector("#status");
 
@@ -23,17 +25,17 @@
       .then(user => {
         const expiration = user.expires_at
           ? new Date(user.expires_at).toLocaleString("fr-FR")
-          : "inconnue";
+          : t("oauth.unknown");
 
         show(
-          `Authentification réussie !\n\n` +
-          `Compte GitHub : ${user.github_login}\n` +
-          `Identifiant : ${user.github_id}\n\n` +
-          `Expiration du jeton d'accès : ${expiration}`
+          `${t("oauth.authenticated")} \n\n` +
+          `${t("oauth.github_account")} : ${user.github_login}\n` +
+          `${t("oauth.identifier")} : ${user.github_id}\n\n` +
+          `${t("oauth.token_expiry")} : ${expiration}`
         );
       })
       .catch(error => {
-        show(`Erreur : ${error.message}`);
+        show(`${t("error")} : ${error.message}`);
       });
   </script>
 </body>

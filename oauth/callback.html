@@ -3,11 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Callback OAuth — OBM</title>
+  <title>OBM — GitHub callback</title>
 </head>
 <body>
-  <h1 data-i18n="oauth.github_feedback">Retour de GitHub</h1>
-
+  <h1 data-i18n="oauth.github_feedback">Retour GitHub</h1>
   <pre id="status" data-i18n="oauth.ongoing_process">Traitement en cours...</pre>
 
   <script type="module">
@@ -15,28 +14,38 @@
     import { t, applyLocale, getLocale } from "../lib/modules/locales/locales.js";
     applyLocale();
 
-    const statusElement = document.querySelector("#status");
+    const status = document.querySelector("#status");
+    const popupMode = !!window.opener;
 
-    function show(message) {
-      statusElement.textContent = message;
+    function report(type, payload = {}) {
+      if (popupMode && !window.opener.closed) {
+        window.opener.postMessage({ channel: "obm-oauth", type, ...payload }, window.location.origin);
+      }
     }
 
-    completeOAuth()
-      .then(user => {
-        const expiration = user.expires_at
-          ? new Date(user.expires_at).toLocaleString(getLocale())
-          : t("oauth.unknown");
+    completeOAuth({
+      storeSession: !popupMode,
+      onStep: step => report("progress", { step })
+    }).then(({ user, sessionId }) => {
+      if (popupMode) {
+        report("success", { user, sessionId });
+        status.textContent = t("oauth.authenticated");
+        window.close();
+        return;
+      }
 
-        show(
-          `${t("oauth.authenticated")} \n\n` +
-          `${t("oauth.github_account")} : ${user.github_login}\n` +
-          `${t("oauth.identifier")} : ${user.github_id}\n\n` +
-          `${t("oauth.token_expiry")} : ${expiration}`
-        );
-      })
-      .catch(error => {
-        show(`${t("error")} : ${error.message}`);
-      });
+      const expiration = user.expires_at
+        ? new Date(user.expires_at).toLocaleString(getLocale())
+        : t("oauth.unknown");
+      status.textContent =
+        `${t("oauth.authenticated")}\n\n` +
+        `${t("oauth.github_account")} : ${user.github_login}\n` +
+        `${t("oauth.identifier")} : ${user.github_id}\n\n` +
+        `${t("oauth.token_expiry")} : ${expiration}`;
+    }).catch(error => {
+      status.textContent = `${t("error")} : ${error.message}`;
+      report("error", { message: error.message });
+    });
   </script>
 </body>
 </html>

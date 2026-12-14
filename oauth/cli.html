@@ -34,11 +34,7 @@
       }
     }
 
-    terminal.innerHTML = [
-      line(" OK ", t("oauth.cli_init")),
-      line(" OK ", t("oauth.cli_pkce")),
-      line("....", t("oauth.cli_waiting"), "wait")
-    ].join("\n");
+    terminal.innerHTML = line("....", t("oauth.cli_init"), "wait");
 
     try {
       const authorizationUrl = await prepareOAuthLogin();

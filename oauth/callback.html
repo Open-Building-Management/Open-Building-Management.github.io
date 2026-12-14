@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Callback OAuth — OBM</title>
+</head>
+<body>
+  <h1 data-i18n="oauth.github_feedback">Retour de GitHub</h1>
+
+  <pre id="status" data-i18n="oauth.ongoing_process">Traitement en cours...</pre>
+
+  <script type="module">
+    import { completeOAuth } from "../lib/modules/obm-oauth.js";
+    import { t, applyLocale, getLocale } from "../lib/modules/locales/locales.js";
+    applyLocale();
+
+    const statusElement = document.querySelector("#status");
+
+    function show(message) {
+      statusElement.textContent = message;
+    }
+
+    completeOAuth()
+      .then(user => {
+        const expiration = user.expires_at
+          ? new Date(user.expires_at).toLocaleString(getLocale())
+          : t("oauth.unknown");
+
+        show(
+          `${t("oauth.authenticated")} \n\n` +
+          `${t("oauth.github_account")} : ${user.github_login}\n` +
+          `${t("oauth.identifier")} : ${user.github_id}\n\n` +
+          `${t("oauth.token_expiry")} : ${expiration}`
+        );
+      })
+      .catch(error => {
+        show(`${t("error")} : ${error.message}`);
+      });
+  </script>
+</body>
+</html>

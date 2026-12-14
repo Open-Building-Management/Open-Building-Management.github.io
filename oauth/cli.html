@@ -25,6 +25,7 @@
 
     function showError(error) {
       terminal.textContent += "\n[ERR ] " + t("error") + " : " + error.message;
+      terminal.classList.add("error");
       if (window.opener && !window.opener.closed) {
         window.opener.postMessage({
           type: "obm-oauth-result",

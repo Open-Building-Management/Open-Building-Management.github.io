@@ -6,46 +6,43 @@
   <title>OBM — GitHub callback</title>
 </head>
 <body>
-  <h1 data-i18n="oauth.github_feedback">Retour GitHub</h1>
-  <pre id="status" data-i18n="oauth.ongoing_process">Traitement en cours...</pre>
+  <p>Returning to OBM…</p>
 
   <script type="module">
     import { completeOAuth } from "../lib/modules/obm-oauth.js";
-    import { t, applyLocale, getLocale } from "../lib/modules/locales/locales.js";
+    import { t, applyLocale } from "../lib/modules/locales/locales.js";
+
     applyLocale();
 
-    const status = document.querySelector("#status");
-    const popupMode = !!window.opener;
+    const params = new URLSearchParams(window.location.search);
+    const response = {
+      channel: "obm-oauth",
+      type: "authorization-response",
+      code: params.get("code"),
+      state: params.get("state"),
+      error: params.get("error"),
+      errorDescription: params.get("error_description")
+    };
 
-    function report(type, payload = {}) {
-      if (popupMode && !window.opener.closed) {
-        window.opener.postMessage({ channel: "obm-oauth", type, ...payload }, window.location.origin);
-      }
-    }
-
-    completeOAuth({
-      storeSession: !popupMode,
-      onStep: step => report("progress", { step })
-    }).then(({ user, sessionId }) => {
-      if (popupMode) {
-        report("success", { user, sessionId });
+    if (window.opener && !window.opener.closed) {
+      // The parent window owns the PKCE verifier and performs the token
+      // exchange, session creation and identity verification.
+      window.opener.postMessage(response, window.location.origin);
+      window.close();
+    } else {
+      // Keep the callback usable for a direct, standalone OAuth test.
+      const status = document.querySelector("p");
+      completeOAuth({
+        code: response.code,
+        state: response.state,
+        error: response.error,
+        errorDescription: response.errorDescription
+      }).then(() => {
         status.textContent = t("oauth.authenticated");
-        window.close();
-        return;
-      }
-
-      const expiration = user.expires_at
-        ? new Date(user.expires_at).toLocaleString(getLocale())
-        : t("oauth.unknown");
-      status.textContent =
-        `${t("oauth.authenticated")}\n\n` +
-        `${t("oauth.github_account")} : ${user.github_login}\n` +
-        `${t("oauth.identifier")} : ${user.github_id}\n\n` +
-        `${t("oauth.token_expiry")} : ${expiration}`;
-    }).catch(error => {
-      status.textContent = `${t("error")} : ${error.message}`;
-      report("error", { message: error.message });
-    });
+      }).catch(error => {
+        status.textContent = `${t("error")} : ${error.message}`;
+      });
+    }
   </script>
 </body>
 </html>

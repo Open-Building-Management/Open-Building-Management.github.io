@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OBM — GitHub authentication</title>
+  <link rel="stylesheet" href="./cli.css">
+</head>
+<body>
+  <main>
+    <header>OBM / AUTHENTICATION</header>
+    <pre id="terminal" aria-live="polite"></pre>
+    <footer>OBM Workflow Launcher</footer>
+  </main>
+
+  <script type="module">
+    import { prepareOAuthLogin } from "../lib/modules/obm-oauth.js";
+    import { t, applyLocale } from "../lib/modules/locales/locales.js";
+
+    applyLocale();
+
+    const terminal = document.querySelector("#terminal");
+    const line = (status, message, className = "ok") =>
+      `<span class="${className}">[${status}]</span> ${message}`;
+
+    function showError(error) {
+      terminal.innerHTML += "\\n" + line("ERR ", `${t("error")} : ${error.message}`, "error");
+      if (window.opener && !window.opener.closed) {
+        window.opener.postMessage({
+          type: "obm-oauth-result",
+          success: false,
+          error: error.message
+        }, window.location.origin);
+      }
+    }
+
+    terminal.innerHTML = [
+      line(" OK ", t("oauth.cli_init")),
+      line(" OK ", t("oauth.cli_pkce")),
+      line("....", t("oauth.cli_waiting"), "wait")
+    ].join("\\n");
+
+    try {
+      const authorizationUrl = await prepareOAuthLogin();
+      terminal.innerHTML = [
+        line(" OK ", t("oauth.cli_init")),
+        line(" OK ", t("oauth.cli_pkce")),
+        line(" OK ", t("oauth.cli_prepared")),
+        line("....", t("oauth.cli_waiting"), "wait")
+      ].join("\\n");
+      window.location.replace(authorizationUrl);
+    } catch (error) {
+      showError(error);
+    }
+  </script>
+</body>
+</html>

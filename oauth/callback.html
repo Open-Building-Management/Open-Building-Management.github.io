@@ -12,7 +12,7 @@
 
   <script type="module">
     import { completeOAuth } from "../lib/modules/obm-oauth.js";
-    import { t, applyLocale } from "../lib/modules/locales/locales.js";
+    import { t, applyLocale, getLocale } from "../lib/modules/locales/locales.js";
     applyLocale();
 
     const statusElement = document.querySelector("#status");
@@ -24,7 +24,7 @@
     completeOAuth()
       .then(user => {
         const expiration = user.expires_at
-          ? new Date(user.expires_at).toLocaleString("fr-FR")
+          ? new Date(user.expires_at).toLocaleString(getLocale())
           : t("oauth.unknown");
 
         show(

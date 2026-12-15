@@ -14,7 +14,7 @@
   </main>
 
   <script type="module">
-    import { completeOAuth } from "../lib/modules/obm-oauth.js";
+    import { completeOAuth, RETURN_URL_KEY } from "../lib/modules/obm-oauth.js";
     import { t, applyLocale } from "../lib/modules/locales/locales.js";
 
     applyLocale();
@@ -51,7 +51,7 @@
       terminal.classList.add("error");
       notifyParent({ success: false, error: error.message });
       const footer = document.querySelector("#footer");
-      const returnUrl = sessionStorage.getItem("obm_oauth_return_url");
+      const returnUrl = sessionStorage.getItem(RETURN_URL_KEY);
       if (returnUrl) {
         const link = document.createElement("a");
         let destination = "/";
@@ -64,7 +64,7 @@
         link.href = destination;
         link.textContent = t("oauth.cli_return_to_obm");
         link.addEventListener("click", () => {
-          sessionStorage.removeItem("obm_oauth_return_url");
+          sessionStorage.removeItem(RETURN_URL_KEY);
         }, { once: true });
         footer.replaceChildren(link);
       } else {
@@ -107,9 +107,9 @@
         }
       });
 
-      const returnUrl = sessionStorage.getItem("obm_oauth_return_url");
+      const returnUrl = sessionStorage.getItem(RETURN_URL_KEY);
       if (!window.opener && returnUrl) {
-        sessionStorage.removeItem("obm_oauth_return_url");
+        sessionStorage.removeItem(RETURN_URL_KEY);
         let destination = "/";
         try {
           const url = new URL(returnUrl, window.location.origin);

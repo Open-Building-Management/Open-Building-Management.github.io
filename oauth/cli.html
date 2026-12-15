@@ -14,7 +14,7 @@
   </main>
 
   <script type="module">
-    import { prepareOAuthLogin } from "../lib/modules/obm-oauth.js";
+    import { prepareOAuthLogin, RETURN_URL_KEY } from "../lib/modules/obm-oauth.js";
     import { t, applyLocale } from "../lib/modules/locales/locales.js";
 
     applyLocale();
@@ -33,7 +33,7 @@
           error: error.message
         }, window.location.origin);
       }
-      const returnUrl = sessionStorage.getItem("obm_oauth_return_url");
+      const returnUrl = sessionStorage.getItem(RETURN_URL_KEY);
       if (returnUrl) {
         const link = document.createElement("a");
         let destination = "/";
@@ -46,7 +46,7 @@
         link.href = destination;
         link.textContent = t("oauth.cli_return_to_obm");
         link.addEventListener("click", () => {
-          sessionStorage.removeItem("obm_oauth_return_url");
+          sessionStorage.removeItem(RETURN_URL_KEY);
         }, { once: true });
         document.querySelector("footer").replaceChildren(link);
       }

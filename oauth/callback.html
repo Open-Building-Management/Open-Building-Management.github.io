@@ -50,7 +50,16 @@
       ].join("\n");
       terminal.classList.add("error");
       notifyParent({ success: false, error: error.message });
-      document.querySelector("#footer").textContent = t("oauth.cli_close_manually");
+      const footer = document.querySelector("#footer");
+      const returnUrl = sessionStorage.getItem("obm_oauth_return_url");
+      if (returnUrl) {
+        const link = document.createElement("a");
+        link.href = "/";
+        link.textContent = t("oauth.cli_return_to_obm");
+        footer.replaceChildren(link);
+      } else {
+        footer.textContent = t("oauth.cli_close_manually");
+      }
     }
 
     terminal.innerHTML = [
@@ -88,8 +97,22 @@
         }
       });
 
-      document.querySelector("#footer").textContent = t("oauth.cli_closing");
-      window.setTimeout(() => window.close(), 1800);
+      const returnUrl = sessionStorage.getItem("obm_oauth_return_url");
+      if (!window.opener && returnUrl) {
+        sessionStorage.removeItem("obm_oauth_return_url");
+        let destination = "/";
+        try {
+          const url = new URL(returnUrl, window.location.origin);
+          if (url.origin === window.location.origin) destination = url.href;
+        } catch {
+          // Keep the safe same-origin homepage as the fallback.
+        }
+        document.querySelector("#footer").textContent = t("oauth.cli_returning");
+        window.setTimeout(() => window.location.replace(destination), 1200);
+      } else {
+        document.querySelector("#footer").textContent = t("oauth.cli_closing");
+        window.setTimeout(() => window.close(), 1800);
+      }
     } catch (error) {
       showError(error);
     }

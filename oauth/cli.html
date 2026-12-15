@@ -33,6 +33,12 @@
           error: error.message
         }, window.location.origin);
       }
+      if (sessionStorage.getItem("obm_oauth_return_url")) {
+        const link = document.createElement("a");
+        link.href = "/";
+        link.textContent = t("oauth.cli_return_to_obm");
+        document.querySelector("footer").replaceChildren(link);
+      }
     }
 
     terminal.innerHTML = line("....", t("oauth.cli_init"), "wait");

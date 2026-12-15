@@ -37,7 +37,7 @@ permalink: /oauth/callback.html
       "[ OK ] " + t("oauth.cli_prepared"),
       "[ OK ] " + t("oauth.cli_received"),
       "[ERR ] " + t("error") + " : " + error.message
-    ].join("\\n");
+    ].join("\n");
     terminal.classList.add("error");
     notifyParent({ success: false, error: error.message });
     const footer = document.querySelector("#footer");
@@ -70,7 +70,7 @@ permalink: /oauth/callback.html
     line("....", t("oauth.cli_exchange"), "wait"),
     line("    ", t("oauth.cli_session")),
     line("    ", t("oauth.cli_verify"))
-  ].join("\\n");
+  ].join("\n");
 
   try {
     const user = await completeOAuth();
@@ -85,7 +85,7 @@ permalink: /oauth/callback.html
       "",
       line(" OK ", t("oauth.cli_success")),
       escapeHtml(t("oauth.cli_welcome") + " " + user.github_login)
-    ].join("\\n");
+    ].join("\n");
 
     notifyParent({
       success: true,

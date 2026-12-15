@@ -1,7 +1,10 @@
 <title>OBM - Open Building Management</title>
 <meta charset="utf-8">
-<link rel="shortcut icon" href="/favicon.ico">
+<link rel="shortcut icon" href="{{ '/favicon.ico' | relative_url }}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="/lib/d3.v6.min.js"></script>
-<link rel="stylesheet" href="/lib/css/shared.css">
-<script type="module" src="/lib/modules/components/obm-navigation.js"></script>
+{% include importmap.html %}
+{% include config-meta.html %}
+<script src="{{ '/lib/d3.v6.min.js' | relative_url }}"></script>
+<link rel="stylesheet" href="{{ '/lib/css/shared.css' | relative_url }}">
+{% include config.html %}
+<script type="module" src="{{ '/lib/modules/components/obm-navigation.js' | relative_url }}"></script>

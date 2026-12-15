@@ -1,9 +1,8 @@
 <!DOCTYPE html>
   <head>
-    {% include three-imports.html %}
     {% include head.html %}
-    <script type="module" src="/lib/modules/components/idf-viewer.js"></script>
-    <script type="module" src="/lib/modules/components/idf-legend.js"></script>
+    <script type="module" src="{{ '/lib/modules/components/idf-viewer.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/lib/modules/components/idf-legend.js' | relative_url }}"></script>
   </head>
 <body>
   {% include menu.html %}
@@ -15,7 +14,11 @@
     </div>
     <div class="row">
       <div class="col">
-        <idf-viewer id="building" src="/models/example.idf" style="height: 500px"></idf-viewer>
+        <idf-viewer 
+          id="building"
+          src="{{ '/models/example.idf' | relative_url }}"
+          style="height: 500px">
+        </idf-viewer>
       </div>
       <div class="col-sm">
         <div class="row">
@@ -38,7 +41,10 @@
     ];
     const viewer = document.querySelector('idf-viewer');
     const model = models[Math.floor(Math.random() * models.length)];
-    viewer.setAttribute('src', `/models/${model}`);
+    viewer.setAttribute(
+      'src',
+      `${window.OBM_CONFIG.modelsBaseUrl}${model}`
+    );
   </script>
   <obm-site-footer></obm-site-footer>
 </body>

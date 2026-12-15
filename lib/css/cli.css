@@ -1,0 +1,52 @@
+:root {
+  color-scheme: dark;
+  font-family: Consolas, "Liberation Mono", monospace;
+  background: #080b0d;
+  color: #d7e0e5;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px;
+  background: #080b0d;
+}
+main {
+  width: min(100%, 760px);
+  margin: 5vh auto;
+  border: 1px solid #29343a;
+  background: #0d1215;
+  box-shadow: 0 18px 60px #0008;
+}
+header {
+  padding: 14px 20px;
+  border-bottom: 1px solid #29343a;
+  color: #91a1aa;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+pre {
+  margin: 0;
+  padding: 24px 20px;
+  min-height: 260px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.9;
+}
+.ok { color: #75d69c; }
+.wait { color: #e8c66a; }
+.error { color: #ff7777; }
+footer {
+  padding: 14px 20px;
+  border-top: 1px solid #29343a;
+  color: #83929a;
+  font-size: 12px;
+}
+@media (max-width: 600px) {
+  body { padding: 12px; }
+  main { margin: 2vh auto; }
+  pre { padding: 18px 14px; font-size: 12px; }
+}

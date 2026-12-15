@@ -1,9 +1,8 @@
 <!DOCTYPE html>
   <head>
-    {% include three-imports.html %}
     {% include head.html %}
-    <script type="module" src="/lib/modules/components/obm-collada-viewer.js"></script>
-    <script type="module" src="/lib/modules/components/obm-collada-scene-editor.js"></script>
+    <script type="module" src="{{ '/lib/modules/components/obm-collada-viewer.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/lib/modules/components/obm-collada-scene-editor.js' | relative_url }}"></script>
   </head>
 <body>
   {% include menu.html %}

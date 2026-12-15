@@ -116,7 +116,7 @@ jobs:
       - name: Check bundle
         run: |
           test -s "${BUNDLE_FILE}"
-          if grep -Eq 'from ["'\''/](@codemirror|codemirror)|import\(["'\''/](@codemirror|codemirror)' "\${BUNDLE_FILE}"; then
+          if grep -Eq 'from ["'\''/](@codemirror|codemirror)|import\(["'\''/](@codemirror|codemirror)' "${BUNDLE_FILE}"; then
             echo "::error::The bundle still contains an external CodeMirror import."
             exit 1
           fi

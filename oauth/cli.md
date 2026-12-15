@@ -14,7 +14,7 @@ permalink: /oauth/cli.html
     `<span class="${className}">[${status}]</span> ${message}`;
 
   function showError(error) {
-    terminal.textContent += "\\n[ERR ] " + t("error") + " : " + error.message;
+    terminal.textContent += "\n[ERR ] " + t("error") + " : " + error.message;
     terminal.classList.add("error");
     if (window.opener && !window.opener.closed) {
       window.opener.postMessage({
@@ -51,7 +51,7 @@ permalink: /oauth/cli.html
       line(" OK ", t("oauth.cli_pkce")),
       line(" OK ", t("oauth.cli_prepared")),
       line("....", t("oauth.cli_waiting"), "wait")
-    ].join("\\n");
+    ].join("\n");
     window.location.replace(authorizationUrl);
   } catch (error) {
     showError(error);

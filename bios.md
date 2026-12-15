@@ -5,9 +5,9 @@ permalink: /bios/
 
 
 <div class="news-grid">
-  <a class="news-card" href="/docs/Bios_Datasheet_FR_2025.pdf">
+  <a class="news-card" href="{{ '/docs/Bios_Datasheet_FR_2025.pdf' | relative_url }}">
     <div class="meta">La régulation intelligente idéale en rénovation</div>
-    <img src="/img/bios_2023_transp.png">
+    <img src="{{ '/img/bios_2023_transp.png' | relative_url }}">
     <h3>BIOS</h3>
     <div class="meta">Building Intelligent Operating System</div>
     <ul class="icon-list">

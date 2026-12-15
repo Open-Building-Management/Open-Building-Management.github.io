@@ -1,10 +1,10 @@
 <!DOCTYPE html>
   <head>
-    {% include three-imports.html %}
+    {% include importmap.html %}
     {% include head.html %}
-    <script type="module" src="/lib/modules/components/idf-viewer.js"></script>
-    <script type="module" src="/lib/modules/components/idf-legend.js"></script>
-    <script type="module" src="/lib/modules/components/geometry-editor.js"></script>
+    <script type="module" src="{{ '/lib/modules/components/idf-viewer.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/lib/modules/components/idf-legend.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/lib/modules/components/geometry-editor.js' | relative_url }}"></script>
   </head>
 <body>
   {% include menu.html %}

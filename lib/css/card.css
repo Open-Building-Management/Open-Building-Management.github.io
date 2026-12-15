@@ -110,13 +110,13 @@
 }
 
 .icon-list li.wrench {
-    --icon: url("/img/icons/wrench.svg");
+    --icon: url("../../img/icons/wrench.svg");
 }
 
 .icon-list .circle-check {
-    --icon: url("/img/icons/circle-check.svg");
+    --icon: url("../../img/icons/circle-check.svg");
 }
 
 .icon-list .euro {
-    --icon: url("/img/icons/euro.svg");
+    --icon: url("../../img/icons/euro.svg");
 }

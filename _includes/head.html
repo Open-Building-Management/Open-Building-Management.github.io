@@ -2,11 +2,8 @@
 <meta charset="utf-8">
 <link rel="shortcut icon" href="{{ '/favicon.ico' | relative_url }}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="obm-models-base-url" content={{ '/models/' | relative_url | jsonify }}>
-<meta name="obm-cli-url" content={{ '/oauth/cli.html' | relative_url | jsonify}}>
-<meta name="obm-callback-url" content={{ '/oauth/callback.html' | relative_url | jsonify }}>
-<meta name="obm-logo-url" content={{ '/img/logoA.svg' | relative_url | jsonify }}>
-<meta name="obm-white-url" content={{ '/img/white.png' | relative_url | jsonify }}>
+{% include importmap.html %}
+{% include config-meta.html %}
 <script src="{{ '/lib/d3.v6.min.js' | relative_url }}"></script>
 <link rel="stylesheet" href="{{ '/lib/css/shared.css' | relative_url }}">
 {% include config.html %}

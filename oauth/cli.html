@@ -33,10 +33,21 @@
           error: error.message
         }, window.location.origin);
       }
-      if (sessionStorage.getItem("obm_oauth_return_url")) {
+      const returnUrl = sessionStorage.getItem("obm_oauth_return_url");
+      if (returnUrl) {
         const link = document.createElement("a");
-        link.href = "/";
+        let destination = "/";
+        try {
+          const url = new URL(returnUrl, window.location.origin);
+          if (url.origin === window.location.origin) destination = url.href;
+        } catch {
+          // Keep the safe same-origin homepage as the fallback.
+        }
+        link.href = destination;
         link.textContent = t("oauth.cli_return_to_obm");
+        link.addEventListener("click", () => {
+          sessionStorage.removeItem("obm_oauth_return_url");
+        }, { once: true });
         document.querySelector("footer").replaceChildren(link);
       }
     }

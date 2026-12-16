@@ -9,11 +9,13 @@
 <body>
   {% include menu.html %}
   <main class="container-fluid">
-    <div class="yml-editor-workspace">
-      <geometry-yml-editor></geometry-yml-editor>
-      <obm-workflow-launcher></obm-workflow-launcher>
+    <div class="scene-workspace">
+      <div class="yml-editor-workspace">
+        <geometry-yml-editor></geometry-yml-editor>
+        <obm-workflow-launcher></obm-workflow-launcher>
+      </div>
+      <idf-viewer id="building" src=""></idf-viewer>
     </div>
-    <idf-viewer id="building" src=""></idf-viewer>
   </main>
   <obm-site-footer></obm-site-footer>
 </body>

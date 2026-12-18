@@ -4,15 +4,19 @@
     <script type="module" src="{{ '/lib/modules/components/idf-viewer.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/idf-legend.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/geometry-editor.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/lib/modules/components/obm-workflow-launcher.js' | relative_url }}"></script>
   </head>
 <body>
   {% include menu.html %}
   <main class="container-fluid">
     <div class="scene-workspace">
-      <geometry-yml-editor
-        src="{{ '/models/example1.yml' | relative_url }}"
-        typewriter>
-      </geometry-yml-editor>
+      <div class="yml-editor-workspace">
+        <geometry-yml-editor
+          src="{{ '/models/example1.yml' | relative_url }}"
+          typewriter>
+        </geometry-yml-editor>
+        <obm-workflow-launcher></obm-workflow-launcher>
+      </div>
       <idf-viewer id="building" src=""></idf-viewer>
     </div>
   </main>

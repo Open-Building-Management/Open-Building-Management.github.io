@@ -2,12 +2,11 @@ name: example
 blocks:
   d1: 10
   d2: 20
-  h1: 3
 
 home:
   level0:
     use_blocks_vars: 1
-    height: h1
+    height: 3
     walls:
       - [0,0,0]
       - [d1,0,0]

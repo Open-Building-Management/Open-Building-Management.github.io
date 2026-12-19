@@ -11,12 +11,20 @@
   <main class="container-fluid">
     <div class="scene-workspace">
       <div class="yml-editor-workspace">
-        <geometry-yml-editor></geometry-yml-editor>
+        <geometry-yml-editor
+          src="{{ '/models/example1.yml' | relative_url }}"
+          typewriter>
+        </geometry-yml-editor>
         <obm-workflow-launcher></obm-workflow-launcher>
       </div>
       <idf-viewer id="building" src=""></idf-viewer>
     </div>
   </main>
   <obm-site-footer></obm-site-footer>
+  <script>
+    customElements.whenDefined("geometry-yml-editor").then(() => {
+      document.querySelector("geometry-yml-editor").loadDefaultModel();
+    });
+  </script>
 </body>
 </html>

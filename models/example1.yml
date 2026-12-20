@@ -13,9 +13,7 @@ home:
       - [d1,d2,0]
       - [0,d2,0]
     constructions:
-      floors: townhouse_basement
       walls: townhouse_basement
-      roofs: floor_internal
     apertures:
       numbers: [5,10,5,10]
       heights: [1,0.8,2,1]

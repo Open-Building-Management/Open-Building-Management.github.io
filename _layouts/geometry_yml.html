@@ -5,12 +5,17 @@
     <script type="module" src="{{ '/lib/modules/components/idf-legend.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/geometry-editor.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/obm-workflow-launcher.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/lib/modules/components/obm-feed-yml.js' | relative_url }}"></script>
   </head>
 <body>
   {% include menu.html %}
+  <template id="feed-yml-css">
+    <link href="{{ '/lib/css/feed-yml.css' | relative_url }}" rel="stylesheet">
+  </template>
   <main class="container-fluid">
     <div class="scene-workspace">
       <div class="yml-editor-workspace">
+        <obm-feed-yml></obm-feed-yml>
         <geometry-yml-editor></geometry-yml-editor>
         <obm-workflow-launcher></obm-workflow-launcher>
       </div>

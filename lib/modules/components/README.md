@@ -1,3 +1,17 @@
+# dispatchEvent audit
+
+`typing-change` is a dispatchEvent message
+
+To verify its correct emission, just type the following js in the console, press return and load a yaml with feed.typewrite switch set to true :-)
+```js
+document.querySelector("geometry-yml-editor")
+    .addEventListener("typing-change", (event) => {
+        console.log("Événement reçu :", event.detail);
+    });
+```
+
+# collada
+
 `<collada-scene-editor>`
 
 Provides a live HTML editor for the scene declarations of a target

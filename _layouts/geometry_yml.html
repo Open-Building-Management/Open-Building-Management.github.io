@@ -2,6 +2,7 @@
   <head>
     {% include head.html %}
     <script type="module" src="{{ '/lib/modules/components/idf-viewer.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/lib/modules/components/obm-artifact-viewer.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/idf-legend.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/geometry-editor.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/obm-workflow-launcher.js' | relative_url }}"></script>
@@ -19,7 +20,9 @@
         <geometry-yml-editor></geometry-yml-editor>
         <obm-workflow-launcher></obm-workflow-launcher>
       </div>
-      <idf-viewer id="building" src=""></idf-viewer>
+      <obm-artifact-viewer>
+        <idf-viewer id="building"></idf-viewer>
+      </obm-artifact-viewer>
     </div>
   </main>
   <obm-site-footer></obm-site-footer>

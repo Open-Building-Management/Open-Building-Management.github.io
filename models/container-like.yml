@@ -1,9 +1,9 @@
-name: example
+name: simple container office
 blocks:
   d1: 10
   d2: 20
 
-home:
+container_office:
   level0:
     use_blocks_vars: 1
     height: 3

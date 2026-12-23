@@ -1,0 +1,50 @@
+name: two-slope roof
+blocks:
+  d1: 10
+  d2: 20
+  h1: 3
+  h2: 4
+  toit_1:
+    - [0,0,h1]
+    - [d1/2,0,h2]
+    - [d1/2,d2,h2]
+    - [0,d2,h1]
+  toit_2:
+    - [d1/2,0,h2]
+    - [d1,0,h1]
+    - [d1,d2,h1]
+    - [d1/2,d2,h2]
+
+home:
+  level0:
+    use_blocks_vars: 1
+    heights: [h1,h2,h1,h1,h2,h1]
+    walls:
+      - [0,0,0]
+      - [d1/2,0,0]
+      - [d1,0,0]
+      - [d1,d2,0]
+      - [d1/2,d2,0]
+      - [0,d2,0]
+    constructions:
+      walls: townhouse_basement
+    roofs: [toit_1, toit_2]
+    apertures:
+      numbers: [2,3,10,1,1,10]
+      heights: [1,1,0.8,2,2,1]
+      widths: [1,1,1,2,2,1]
+      sill_heights: [1,1,1,0,0,1]
+      constructions:
+        - simple_glass_wall
+        - simple_glass_wall
+        - window_pvc
+        - simple_glass_wall
+        - window_pvc
+        - window_pvc
+      types:
+        - aperture
+        - aperture
+        - aperture
+        - door
+        - door
+        - aperture

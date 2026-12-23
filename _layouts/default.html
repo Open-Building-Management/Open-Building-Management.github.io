@@ -12,6 +12,13 @@
         Maitrisez le fonctionnement de votre bâtiment à travers un jumeau numérique
       </h1>
     </div>
+    <div class="row mb-3">
+      <a
+        class="btn btn-success"
+        href="{{ '/geo/' | relative_url }}" 
+        data-i18n="home.try"
+      >Passer à la construction</a>
+    </div>
     <div class="row">
       <div class="col">
         <idf-viewer 
@@ -23,13 +30,6 @@
       <div class="col-sm">
         <div class="row">
           <idf-legend viewer="building"></idf-legend>
-        </div>
-        <div class="row">
-          <a
-            class="btn btn-success"
-            href="{{ '/geo/' | relative_url }}" 
-            data-i18n="home.try"
-          >Passer à la construction</a>
         </div>
       </div>
     </div>

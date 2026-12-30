@@ -26,7 +26,11 @@
       </obm-card-carousel>
     </div>
     <div class="col-sm">
-      <obm-cli name=bios></obm-cli>
+      <obm-cli
+        name=bios
+        model-url="{{ '/trained/model.json' | relative_url }}"
+      >
+      </obm-cli>
     </div>
   </div>
   </main>

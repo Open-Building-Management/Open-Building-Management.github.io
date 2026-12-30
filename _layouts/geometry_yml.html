@@ -2,6 +2,7 @@
 <html>
   <head>
     {% include head.html %}
+    <link rel="stylesheet" href="{{ '/lib/css/geometry.css' | relative_url }}">
     <script type="module" src="{{ '/lib/modules/components/idf-viewer.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/obm-artifact-viewer.js' | relative_url }}"></script>
     <script type="module" src="{{ '/lib/modules/components/idf-legend.js' | relative_url }}"></script>
@@ -11,19 +12,83 @@
   </head>
 <body>
   {% include menu.html %}
-  <template id="feed-yml-css">
-    <link href="{{ '/lib/css/feed-yml.css' | relative_url }}" rel="stylesheet">
-  </template>
-  <main class="container-fluid">
-    <div class="scene-workspace">
-      <div class="yml-editor-workspace">
+  <main class="container-fluid geometry-page">
+    <header class="geometry-intro">
+      <p class="geometry-eyebrow" data-i18n="geometry.eyebrow">BUILDING GEOMETRY</p>
+      <h1 data-i18n="geometry.title">Create your building geometry</h1>
+      <p class="geometry-lead" data-i18n="geometry.intro">
+        Describe your building, explore it in 3D and generate an EnergyPlus model.
+      </p>
+    </header>
+
+    <nav class="geometry-steps" aria-label="Geometry workflow">
+      <a href="#geometry-examples" class="geometry-step">
+        <span class="geometry-step__number">1</span>
+        <span data-i18n="geometry.step_example">Start with an example</span>
+      </a>
+      <a href="#geometry-editor" class="geometry-step">
+        <span class="geometry-step__number">2</span>
+        <span data-i18n="geometry.step_edit">Edit the geometry</span>
+      </a>
+      <a href="#geometry-preview" class="geometry-step">
+        <span class="geometry-step__number">3</span>
+        <span data-i18n="geometry.step_preview">Explore the 3D preview</span>
+      </a>
+      <a href="#geometry-generate" class="geometry-step">
+        <span class="geometry-step__number">4</span>
+        <span data-i18n="geometry.step_generate">Generate your model</span>
+      </a>
+    </nav>
+
+    <div class="scene-workspace geometry-workspace">
+      <section class="yml-editor-workspace geometry-editor-column" aria-labelledby="geometry-edit-title">
+        <div class="geometry-section-heading" id="geometry-examples">
+          <div>
+            <span class="geometry-section-kicker" data-i18n="geometry.step_one">STEP 1</span>
+            <h2 data-i18n="geometry.examples_title">Choose an example</h2>
+            <p data-i18n="geometry.examples_text">Load a ready-to-use building and use it as a starting point.</p>
+          </div>
+        </div>
+        <template id="feed-yml-css">
+          <link href="{{ '/lib/css/feed-yml.css' | relative_url }}" rel="stylesheet">
+        </template>
         <obm-feed-yml></obm-feed-yml>
+
+        <div class="geometry-section-heading geometry-editor-heading" id="geometry-editor">
+          <div>
+            <span class="geometry-section-kicker" data-i18n="geometry.step_two">STEP 2</span>
+            <h2 id="geometry-edit-title" data-i18n="geometry.editor_title">Edit your geometry</h2>
+            <p data-i18n="geometry.editor_text">Change the YAML description. Suggestions appear as you type to help you discover the available properties.</p>
+          </div>
+        </div>
+        <p class="geometry-tip">
+          <span class="geometry-tip__icon" aria-hidden="true">⌨</span>
+          <span data-i18n="geometry.autocomplete_tip">Tip: press Ctrl + Space in the editor to open suggestions.</span>
+        </p>
         <geometry-yml-editor></geometry-yml-editor>
+
+        <div class="geometry-section-heading geometry-generate-heading" id="geometry-generate">
+          <div>
+            <span class="geometry-section-kicker" data-i18n="geometry.step_four">STEP 4</span>
+            <h2 data-i18n="geometry.generate_title">Generate your EnergyPlus model</h2>
+            <p data-i18n="geometry.generate_text">When you're ready, sign in with GitHub to launch the model generation.</p>
+          </div>
+        </div>
         <obm-workflow-launcher></obm-workflow-launcher>
-      </div>
-      <obm-artifact-viewer>
-        <idf-viewer id="building"></idf-viewer>
-      </obm-artifact-viewer>
+      </section>
+
+      <section class="geometry-preview-column" id="geometry-preview" aria-labelledby="geometry-preview-title">
+        <div class="geometry-section-heading">
+          <div>
+            <span class="geometry-section-kicker" data-i18n="geometry.step_three">STEP 3</span>
+            <h2 id="geometry-preview-title" data-i18n="geometry.preview_title">Explore your building</h2>
+            <p data-i18n="geometry.preview_text">The 3D view helps you check the shape of your building.</p>
+          </div>
+        </div>
+        <obm-artifact-viewer>
+          <idf-viewer id="building"></idf-viewer>
+        </obm-artifact-viewer>
+      </section>
     </div>
   </main>
   <obm-site-footer></obm-site-footer>

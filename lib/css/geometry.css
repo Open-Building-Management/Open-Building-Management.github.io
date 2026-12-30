@@ -1,0 +1,188 @@
+/* Geometry page: discovery-oriented presentation without changing editor behaviour. */
+.geometry-page {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 28px clamp(16px, 3vw, 42px) 48px;
+  box-sizing: border-box;
+}
+
+.geometry-intro {
+  max-width: 760px;
+  margin: 0 auto 26px;
+  text-align: center;
+}
+
+.geometry-eyebrow,
+.geometry-section-kicker {
+  margin: 0 0 8px;
+  color: #526f60;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.geometry-intro h1 {
+  margin: 0;
+  color: #202820;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+  font-weight: 650;
+}
+
+.geometry-lead {
+  max-width: 620px;
+  margin: 14px auto 0;
+  color: #59645d;
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
+
+.geometry-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 1120px;
+  margin: 0 auto 30px;
+}
+
+.geometry-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 9px 13px;
+  border: 1px solid #e1e7e2;
+  border-radius: 10px;
+  background: #fbfcfb;
+  color: #35443a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.geometry-step:hover {
+  border-color: #9aafa0;
+  background: #f3f7f3;
+}
+
+.geometry-step:focus-visible {
+  outline: 2px solid #526f60;
+  outline-offset: 3px;
+}
+
+.geometry-step__number {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #e8efe9;
+  color: #385642;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.geometry-workspace {
+  align-items: start;
+  gap: clamp(18px, 2vw, 30px);
+}
+
+.geometry-editor-column,
+.geometry-preview-column {
+  min-width: 0;
+}
+
+.geometry-section-heading {
+  margin: 0 0 12px;
+}
+
+.geometry-section-heading h2 {
+  margin: 0;
+  color: #26332a;
+  font-size: 1.3rem;
+  line-height: 1.25;
+}
+
+.geometry-section-heading p {
+  margin: 6px 0 0;
+  color: #667169;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.geometry-section-kicker {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.68rem;
+}
+
+.geometry-editor-heading {
+  margin-top: 24px;
+}
+
+.geometry-generate-heading {
+  margin-top: 24px;
+}
+
+.geometry-tip {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 10px;
+  padding: 9px 12px;
+  border-left: 3px solid #8da895;
+  border-radius: 0 6px 6px 0;
+  background: #f4f7f4;
+  color: #4b5c50;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.geometry-tip__icon {
+  flex: 0 0 auto;
+  font-size: 1.05rem;
+}
+
+.geometry-preview-column > obm-artifact-viewer {
+  display: block;
+  min-height: 400px;
+}
+
+@media (max-width: 800px) {
+  .geometry-page {
+    padding-top: 22px;
+  }
+
+  .geometry-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .geometry-steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 7px;
+  }
+
+  .geometry-step {
+    min-height: 44px;
+  }
+
+  .geometry-intro {
+    text-align: left;
+  }
+
+  .geometry-lead {
+    margin-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .geometry-step {
+    transition: none;
+  }
+}

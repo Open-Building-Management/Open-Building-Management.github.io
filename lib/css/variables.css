@@ -3,4 +3,10 @@
     --obm-border-width: 2px;
     --obm-radius: 14px;
     --obm-radius-button: 999px;
+    --card-bg: white;
+    --card-text: #303030;
+    --card-href: #26734d;
+    --card-bg-hover: #526f60;
+    --card-text-hover: white;
+    --card-shadow: #9a5252e2;
 }

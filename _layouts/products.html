@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html
+  lang="{{ page.lang }}"
+  data-lang-fr="{{ '/fr/bios/' | relative_url }}"
+  data-lang-en="{{ '/en/bios/' | relative_url }}"
+>
+  <head>
+    {% include head.html %}
+    <link rel="stylesheet" href="{{ '/lib/css/variables.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/lib/css/card.css' | relative_url }}">
+    <script type="module" src="{{ '/lib/modules/components/obm-card-carousel.js' | relative_url }}"></script>
+    <script type="module" src="{{ '/lib/modules/components/obm-cli.js' | relative_url }}"></script>
+  </head>
+<body>
+  {% include menu.html %}
+  <main class="container-fluid">
+    <div class="row">
+    <div class="col">
+      <obm-card-carousel>
+        {% assign products = site.bios
+          | where: "lang", page.lang
+          | sort: "order" %}
+        {% for product in products %}
+          {% include slides/product.html product=product %}
+        {% endfor %}
+      </obm-card-carousel>
+    </div>
+    <div class="col-sm">
+      <obm-cli
+        name=bios
+        model-url="{{ '/trained/model.json' | relative_url }}"
+      >
+      </obm-cli>
+    </div>
+  </div>
+  </main>
+  <obm-site-footer></obm-site-footer>
+</body>
+</html>

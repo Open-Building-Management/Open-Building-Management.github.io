@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="74.375694mm"
+   height="92.902229mm"
+   viewBox="0 0 74.375694 92.902229"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="74.375694"
+       height="92.902229"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath66">
+      <path
+         d="m 428.5,90 h 6.5 v 7 h -6.5 z"
+         id="path66" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath68">
+      <path
+         d="m 428.5,96 h 6.5 v 7 h -6.5 z"
+         id="path68" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath70">
+      <path
+         d="m 428.5,102 h 6.5 v 7 h -6.5 z"
+         id="path70" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath90">
+      <path
+         d="m 671,173 h 11 v 3.664 h -11 z"
+         transform="translate(-671.34639,-176.57617)"
+         id="path90" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath92">
+      <path
+         d="m 696,173 h 12 v 3.664 h -12 z"
+         transform="translate(-696.61855,-176.57617)"
+         id="path92" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath94">
+      <path
+         d="m 722,173 h 11 v 3.664 h -11 z"
+         transform="translate(-721.8907,-176.57617)"
+         id="path94" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath96">
+      <path
+         d="m 747,173 h 11 v 3.664 h -11 z"
+         transform="translate(-747.16286,-176.57617)"
+         id="path96" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath23">
+      <path
+         d="m 43.500001,344.00001 h 6.5 v 7 h -6.5 z"
+         id="path23" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath25">
+      <path
+         d="m 43.500001,353.00001 h 6.5 v 1 h -6.5 z"
+         id="path25" />
+    </clipPath>
+    <linearGradient
+       x1="0"
+       y1="96.551727"
+       x2="0"
+       y2="55.172413"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.21753723,0,0,0.21753723,46.434375,62.353487)"
+       spreadMethod="pad"
+       id="linearGradient55">
+      <stop
+         style="stop-opacity:1;stop-color:#4daf4a"
+         offset="0"
+         id="stop52" />
+      <stop
+         style="stop-opacity:1;stop-color:#4daf4a"
+         offset="0"
+         id="stop53" />
+      <stop
+         style="stop-opacity:1;stop-color:#4daf4a"
+         offset="1"
+         id="stop54" />
+      <stop
+         style="stop-opacity:1;stop-color:#4daf4a"
+         offset="1"
+         id="stop55" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-59.531249,-3.4395832)">
+    <text
+       id="text62"
+       xml:space="preserve"
+       x="79.224525"
+       y="17.301477"
+       style="font-size:4.23333px;stroke-width:0.352778"
+       inkscape:export-filename="sud.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"><tspan
+         id="tspan62"
+         style="font-variant:normal;font-weight:normal;font-size:2.61056px;font-family:'DejaVu Serif';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="79.224525"
+         y="17.301477">Température intérieure</tspan></text>
+    <text
+       id="text63"
+       xml:space="preserve"
+       transform="rotate(-90)"
+       x="-44.371273"
+       y="75.817596"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan63"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="-44.371273"
+         y="75.817596">% temps</tspan><tspan
+         id="tspan64"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="-44.371273"
+         y="77.992973">d'occupation</tspan><tspan
+         id="tspan65"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="-44.371273"
+         y="80.168343">des locaux</tspan></text>
+    <path
+       id="path65"
+       d="m 428.5,90.332 h 6.168 V 96.5 H 428.5 Z"
+       style="fill:#377eb8;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(0.35277776,0,0,0.35277776,-86.07777,-7.5251065)"
+       clip-path="url(#clipPath66)" />
+    <path
+       id="path67"
+       d="m 428.5,96.5 h 6.168 v 6.168 H 428.5 Z"
+       style="fill:#4daf4a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(0.35277776,0,0,0.35277776,-86.07777,-7.5251065)"
+       clip-path="url(#clipPath68)" />
+    <path
+       id="path69"
+       d="m 428.5,102.664 h 6.168 v 6.168 H 428.5 Z"
+       style="fill:#e49f1a;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(0.35277776,0,0,0.35277776,-86.07777,-7.5251065)"
+       clip-path="url(#clipPath70)" />
+    <text
+       id="text70"
+       xml:space="preserve"
+       x="67.697952"
+       y="25.896128"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan70"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'DejaVu Serif';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="67.697952"
+         y="25.896128">&lt; 19°C</tspan><tspan
+         id="tspan71"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'DejaVu Serif';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="67.697952"
+         y="28.071501">19 à 21°C</tspan><tspan
+         id="tspan72"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'DejaVu Serif';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="67.697952"
+         y="30.246874">&gt; 21°C</tspan></text>
+    <path
+       id="path89"
+       d="m 87.549563,47.271155 v 1.30634"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text89"
+       xml:space="preserve"
+       x="85.891068"
+       y="50.1563"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan89"
+         style="font-variant:normal;font-weight:normal;font-size:1.30522px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="85.891068"
+         y="50.1563">2025</tspan></text>
+    <text
+       id="text90"
+       xml:space="preserve"
+       transform="matrix(0.35277776,0,0,0.35277776,85.670813,51.592045)"
+       clip-path="url(#clipPath90)"><tspan
+         id="tspan90"
+         style="font-variant:normal;font-weight:normal;font-size:3.69984px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">20/10</tspan></text>
+    <path
+       id="path91"
+       d="m 96.465313,47.271155 v 1.30634"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text91"
+       xml:space="preserve"
+       x="94.806519"
+       y="50.1563"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan91"
+         style="font-variant:normal;font-weight:normal;font-size:1.30522px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="94.806519"
+         y="50.1563">2025</tspan></text>
+    <text
+       id="text92"
+       xml:space="preserve"
+       transform="matrix(0.35277776,0,0,0.35277776,94.586263,51.592045)"
+       clip-path="url(#clipPath92)"><tspan
+         id="tspan92"
+         style="font-variant:normal;font-weight:normal;font-size:3.69984px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">27/10</tspan></text>
+    <path
+       id="path93"
+       d="m 105.38142,47.271155 v 1.30634"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text93"
+       xml:space="preserve"
+       x="103.72197"
+       y="50.1563"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan93"
+         style="font-variant:normal;font-weight:normal;font-size:1.30522px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="103.72197"
+         y="50.1563">2025</tspan></text>
+    <text
+       id="text94"
+       xml:space="preserve"
+       transform="matrix(0.35277776,0,0,0.35277776,103.50172,51.592045)"
+       clip-path="url(#clipPath94)"><tspan
+         id="tspan94"
+         style="font-variant:normal;font-weight:normal;font-size:3.69984px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">03/11</tspan></text>
+    <path
+       id="path95"
+       d="m 114.29576,47.271155 v 1.30634"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text95"
+       xml:space="preserve"
+       x="112.63742"
+       y="50.1563"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan95"
+         style="font-variant:normal;font-weight:normal;font-size:1.30522px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="112.63742"
+         y="50.1563">2025</tspan></text>
+    <text
+       id="text96"
+       xml:space="preserve"
+       transform="matrix(0.35277776,0,0,0.35277776,112.41717,51.592045)"
+       clip-path="url(#clipPath96)"><tspan
+         id="tspan96"
+         style="font-variant:normal;font-weight:normal;font-size:3.69984px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         x="0"
+         y="0">10/11</tspan></text>
+    <path
+       id="path101"
+       d="m 110.72953,41.246425 h 7.13281 v 6.02473 h -7.13281 z"
+       style="fill:#377eb8;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778" />
+    <path
+       id="path107"
+       d="m 83.982983,32.888765 h 7.13281 v 14.3838 h -7.13281 z"
+       style="fill:#4daf4a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778" />
+    <path
+       id="path108"
+       d="m 92.899083,29.520795 h 7.132817 v 17.75036 h -7.132817 z"
+       style="fill:#4daf4a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778" />
+    <path
+       id="path109"
+       d="m 101.81484,37.086115 h 7.13281 v 10.18645 h -7.13281 z"
+       style="fill:#4daf4a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778" />
+    <path
+       id="path110"
+       d="m 110.72953,31.875935 h 7.13281 v 9.3719 h -7.13281 z"
+       style="fill:#4daf4a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778" />
+    <path
+       id="path119"
+       d="m 83.982983,24.897283 h 7.13281 v 7.991122 h -7.13281 z"
+       style="fill:#e49f1a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778" />
+    <path
+       id="path120"
+       d="m 92.899083,23.778273 h 7.132817 v 5.743582 h -7.132817 z"
+       style="fill:#e49f1a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778" />
+    <path
+       id="path121"
+       d="m 101.81484,24.351543 h 7.13281 v 12.733162 h -7.13281 z"
+       style="fill:#e49f1a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778" />
+    <path
+       id="path122"
+       d="m 110.72953,23.843183 h 7.13281 v 8.032752 h -7.13281 z"
+       style="fill:#e49f1a;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       inkscape:export-filename="sud_confort.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <path
+       id="path22"
+       d="m 43.5,344.332 h 6.168 V 350.5 H 43.5 Z"
+       style="fill:#90cef4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       transform="matrix(0.35277776,0,0,0.35277776,50.535417,-62.441653)"
+       clip-path="url(#clipPath23)" />
+    <text
+       id="text23"
+       xml:space="preserve"
+       x="68.491699"
+       y="60.585159"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan23"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:Ubuntu;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="68.491699"
+         y="60.585159">Occupation</tspan></text>
+    <path
+       id="path24"
+       d="m 43.5,353.582 h 6.168"
+       style="fill:none;stroke:#ff0000;stroke-width:0.616641;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.616641, 0.616641;stroke-dashoffset:0;stroke-opacity:1"
+       transform="matrix(0.35277776,0,0,0.35277776,50.535417,-62.441653)"
+       clip-path="url(#clipPath25)" />
+    <text
+       id="text25"
+       xml:space="preserve"
+       x="68.491699"
+       y="62.729439"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan25"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:Ubuntu;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="68.491699"
+         y="62.729439">Energie</tspan></text>
+    <path
+       id="path27"
+       d="m 68.297071,92.808085 v 1.30633"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text27"
+       xml:space="preserve"
+       x="67.60453"
+       y="96.311028"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan27"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="67.60453"
+         y="96.311028">0</tspan></text>
+    <path
+       id="path28"
+       d="m 80.019876,92.808085 v 1.30633"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text28"
+       xml:space="preserve"
+       x="78.635757"
+       y="96.311028"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan28"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="78.635757"
+         y="96.311028">20</tspan></text>
+    <path
+       id="path29"
+       d="m 91.744447,92.808085 v 1.30633"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text29"
+       xml:space="preserve"
+       x="90.359322"
+       y="96.311028"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan29"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="90.359322"
+         y="96.311028">40</tspan></text>
+    <path
+       id="path30"
+       d="m 103.46726,92.808085 v 1.30633"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text30"
+       xml:space="preserve"
+       x="102.08288"
+       y="96.311028"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan30"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="102.08288"
+         y="96.311028">60</tspan></text>
+    <path
+       id="path31"
+       d="m 115.19147,92.808085 v 1.30633"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text31"
+       xml:space="preserve"
+       x="113.80644"
+       y="96.311028"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan31"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="113.80644"
+         y="96.311028">80</tspan></text>
+    <path
+       id="path32"
+       d="m 126.91463,92.808085 v 1.30633"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text32"
+       xml:space="preserve"
+       x="124.83766"
+       y="96.311028"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan32"
+         style="font-variant:normal;font-weight:normal;font-size:2.17399px;font-family:'DejaVu Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="124.83766"
+         y="96.311028">100</tspan></text>
+    <path
+       id="path36"
+       d="M 68.297071,92.917095 V 66.812947"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+    <path
+       id="path37"
+       d="M 68.188063,92.467655 H 66.883138"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text37"
+       xml:space="preserve"
+       x="63.267216"
+       y="92.954659"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan37"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="63.267216"
+         y="92.954659">17.0</tspan></text>
+    <path
+       id="path39"
+       d="M 68.188063,87.966917 H 66.883138"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text39"
+       xml:space="preserve"
+       x="63.267216"
+       y="88.453896"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan39"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="63.267216"
+         y="88.453896">18.0</tspan></text>
+    <path
+       id="path41"
+       d="M 68.188063,83.466527 H 66.883138"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text41"
+       xml:space="preserve"
+       x="63.267216"
+       y="83.953133"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan41"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="63.267216"
+         y="83.953133">19.0</tspan></text>
+    <path
+       id="path43"
+       d="M 68.188063,78.965787 H 66.883138"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text43"
+       xml:space="preserve"
+       x="63.267216"
+       y="79.452354"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan43"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="63.267216"
+         y="79.452354">20.0</tspan></text>
+    <path
+       id="path45"
+       d="M 68.188063,74.463637 H 66.883138"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text45"
+       xml:space="preserve"
+       x="63.267216"
+       y="74.951591"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan45"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="63.267216"
+         y="74.951591">21.0</tspan></text>
+    <path
+       id="path47"
+       d="M 68.188063,69.962897 H 66.883138"
+       style="fill:none;stroke:#000000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text47"
+       xml:space="preserve"
+       x="63.267216"
+       y="70.450821"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan47"
+         style="font-variant:normal;font-weight:normal;font-size:1.52276px;font-family:'Liberation Sans';writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="63.267216"
+         y="70.450821">22.0</tspan></text>
+    <path
+       id="path50"
+       d="m 68.188063,92.808085 h 8.206316 l 0.587022,-11.746438 h 1.758244 l 0.585611,11.746438 h 3.516842 l 0.587022,-26.104148 0.585611,26.104148 h 2.931236 l 0.58561,-26.104148 0.58702,26.104148 h 0.58561 l 0.58561,-26.104148 h 1.76001 l 0.58561,26.104148 h 12.309833 l 0.58596,-26.104148 h 0.58562 l 0.58702,26.104148 h 12.30983 l 0.58561,-26.104148 0.58596,26.104148"
+       style="fill:none;stroke:#ff0000;stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.217537, 0.217537;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cccccccccccccccccccccc" />
+    <path
+       id="path51"
+       d="m 68.188063,92.808085 h 22.274744 l 0.58702,-26.104148 h 5.27509 l 0.58561,26.104148 h 7.620703 l 0.58562,-26.104148 h 5.27649 l 0.58561,26.104148 h 7.62036 l 0.58596,-26.104148 h 5.2765 l 0.58561,26.104148 c 3.10353,-0.13958 0.0515,0 -56.859317,0 z"
+       style="fill:#90cef4;fill-opacity:0.5;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+       sodipodi:nodetypes="cccccccccccccc" />
+    <path
+       id="path52"
+       d="m 68.188063,84.257457 0.585611,0.4505 0.587022,0.44944 0.585611,0.89958 0.585964,0.45085 0.587022,0.89993 0.585611,0.89959 0.587022,0.45085 h 0.585611 l 0.585611,0.89958 0.587023,0.89994 h 0.585611 l 0.585964,0.90134 0.587022,0.44909 0.585611,0.899938 h 0.587022 l 0.585611,-0.44909 0.585611,-3.150298 0.587022,-7.20161 0.585611,4.04989 0.585964,-4.04989 0.587023,3.6008 h 0.585611 l 0.587022,-1.35043 0.585611,0.4505 0.585611,0.89993 0.587022,-1.80128 h 1.171575 l 0.587022,0.90135 0.585611,0.89993 h 0.587019 l 0.58562,-1.35043 0.58561,-0.45085 0.58702,-2.69946 h 0.58561 l 0.58561,1.34903 0.58738,-1.79952 0.58561,-1.35044 h 0.58702 l 0.58561,-0.44944 0.58561,0.44944 0.58702,-12.60228 0.58561,8.10155 0.58562,-2.69946 0.58737,3.14995 h 0.58562 l 0.58561,4.50074 0.58702,1.35043 0.58561,1.34903 0.58702,1.35043 0.58561,0.90135 0.58561,0.44944 0.58703,-0.44944 h 0.58596 l 0.585613,0.44944 h 0.58702 l 0.58561,0.45049 h 1.75825 l 0.58702,-0.45049 0.58597,-0.44944 0.58561,-4.0513 0.58702,-2.25037 0.58561,-1.35044 0.58561,-4.94982 h 1.17263 l 0.58703,-1.35079 0.58596,2.25037 0.58561,0.44944 0.58702,0.4505 0.58562,0.44944 0.58561,3.15136 0.58702,2.69946 0.58561,0.90134 h 0.58702 l 0.58597,1.34903 h 0.58561 l 0.58702,0.45085 h 0.58561 l 0.58561,-0.45085 h 2.34527 l 0.58596,-4.94983 h 0.58702 l 0.58561,-0.4505 0.58562,-0.89993 h 0.58702 l 0.58561,-1.80093 0.58702,-1.34938 0.58561,-0.89958 0.58597,0.44909 0.58702,0.45049 0.58561,1.34938 0.58561,2.70086 0.58702,2.25037 0.58561,0.89959 0.58703,-0.44909 0.58561,0.44909 0.58596,0.45085 0.58702,0.45049 0.58561,0.44944 0.58562,0.4505 h 1.17263 l 0.58702,0.44909 0.58561,0.45085 h 0.58597 l 0.58702,0.45049"
+       style="fill:none;stroke:url(#linearGradient55);stroke-width:0.217537;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc" />
+    <text
+       id="text22"
+       xml:space="preserve"
+       inkscape:export-filename="sud_details.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       x="82.193207"
+       y="59.308094"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan22"
+         style="font-variant:normal;font-weight:normal;font-size:2.61056px;font-family:Ubuntu;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="82.193207"
+         dx="0 0 0 0 0 0 0 0 0 0 0 0 -0.026105555 0"
+         y="59.308094">Données brutes</tspan></text>
+    <text
+       id="text22-9"
+       xml:space="preserve"
+       inkscape:export-filename="sud_details.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       x="82.193207"
+       y="63.14455"
+       style="font-size:4.23333px;stroke-width:0.352778"><tspan
+         id="tspan22-3"
+         style="font-variant:normal;font-weight:normal;font-size:2.61056px;font-family:Ubuntu;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.352778"
+         x="82.193207"
+         dx="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.036547776 -0.036547776"
+         y="63.14455">Semaine du lundi 10 novembre 2025</tspan></text>
+    <rect
+       style="fill:none;stroke-width:0.591"
+       id="rect9"
+       width="68.791664"
+       height="8.7312498"
+       x="59.53125"
+       y="3.4395833" />
+  </g>
+</svg>

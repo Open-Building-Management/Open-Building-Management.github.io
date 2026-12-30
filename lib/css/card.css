@@ -17,8 +17,8 @@
     border: var(--obm-border-width) solid var(--obm-border);
     border-radius: var(--obm-radius);
 
-    background: #fff;
-    color: #202020;
+    background: var(--card-bg);
+    color: var(--card-text);
     text-decoration: none;
 
     transition:
@@ -26,6 +26,54 @@
         box-shadow 180ms ease,
         background-color 180ms ease,
         color 180ms ease;
+}
+
+/* Survol */
+.news-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 4px 4px 0 var(--card-shadow);
+    background-color: var(--card-bg-hover);
+    color: var(--card-text-hover);
+}
+
+/* Clavier */
+.news-card:focus-visible {
+    outline: 3px solid #3978c5;
+    outline-offset: 4px;
+}
+
+.news-card a {
+    color: var(--card-href);
+    font-weight: 600;
+    text-decoration: none;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+
+    transition:
+        color 180ms ease,
+        text-decoration-color 180ms ease;
+}
+
+/* Liens visités */
+.news-card a:visited {
+    color: #3978c5;
+}
+
+.news-card:hover a,
+.news-card:hover a:visited {
+    color: white;
+}
+
+.news-card a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.news-card a:focus-visible {
+    outline: 2px solid #3978c5;
+    outline-offset: 3px;
+    border-radius: 2px;
 }
 
 /* Titre */
@@ -48,20 +96,6 @@
 .news-card p {
     margin: 0;
     line-height: 1.55;
-}
-
-/* Survol */
-.news-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 4px 4px 0 var(--obm-border);
-    background-color: var(--obm-border);
-    color: white;
-}
-
-/* Clavier */
-.news-card:focus-visible {
-    outline: 3px solid #3978c5;
-    outline-offset: 4px;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,0 +1,41 @@
+{% capture card_style %}
+  {% if include.product.bg %}
+    --card-bg: {{ include.product.bg }};
+  {% endif %}
+  {% if include.product.text %}
+    --card-text: {{ include.product.text }};
+  {% endif %}
+  {% if include.product.bg_hover %}
+    --card-bg-hover: {{ include.product.bg_hover }};
+  {% endif %}
+  {% if include.product.text_hover %}
+    --card-text-hover: {{ include.product.text_hover }};
+  {% endif %}
+{% endcapture %}
+
+<div class="carousel-slide">
+  <div class="news-grid">
+    <div class="news-card"
+      {% if card_style != blank %}
+        style="{{ card_style | strip_newlines | strip }}"
+      {% endif %}
+    >
+      {% if include.product.label %}
+        <div class="meta">{{ include.product.label }}</div>
+      {% endif %}
+      {% if include.product.image %}
+        <img
+          src="{{ include.product.image | prepend: '/img/' | relative_url }}"
+          alt="{{ include.product.heading }}"
+        >
+      {% endif %}
+      {% if include.product.heading %}
+        <h3>{{ include.product.heading }}</h3>
+      {% endif %}
+      {% if include.product.subtitle %}
+        <div class="meta">{{ include.product.subtitle }}</div>
+      {% endif %}
+      {{ include.product.content }}
+    </div>
+  </div>
+</div>

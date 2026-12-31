@@ -16,7 +16,13 @@
   {% assign color2 = "#9E62E1" %}
   {% assign color3 = "#FFC000" %}
   {% assign color4 = "#FC70E1" %}
-  <main class="container-fluid geometry-page">
+  <main class="container-fluid geometry-page" data-mode="discovery">
+    <fieldset class="geometry-mode-switch">
+      <legend data-i18n="geometry.mode_label">Display mode</legend>
+      <button type="button" data-geometry-mode="discovery" aria-pressed="true" data-i18n="geometry.mode_discovery">Discovery</button>
+      <button type="button" data-geometry-mode="expert" aria-pressed="false" data-i18n="geometry.mode_expert">Expert</button>
+    </fieldset>
+
     <header class="geometry-intro">
       <p class="geometry-eyebrow" data-i18n="geometry.eyebrow">BUILDING GEOMETRY</p>
       <h1 data-i18n="geometry.title">Create your building geometry</h1>
@@ -96,5 +102,46 @@
     </div>
   </main>
   <obm-site-footer></obm-site-footer>
+  <script>
+    (() => {
+      const page = document.querySelector(".geometry-page");
+      const buttons = document.querySelectorAll("[data-geometry-mode]");
+      const storageKey = "obm.geometry.mode";
+
+      const setMode = (mode, persist = true) => {
+        const selectedMode = mode === "expert" ? "expert" : "discovery";
+        page.dataset.mode = selectedMode;
+
+        buttons.forEach((button) => {
+          button.setAttribute(
+            "aria-pressed",
+            String(button.dataset.geometryMode === selectedMode)
+          );
+        });
+
+        if (persist) {
+          try {
+            localStorage.setItem(storageKey, selectedMode);
+          } catch {
+            // The page still works when browser storage is unavailable.
+          }
+        }
+      };
+
+      let initialMode = "discovery";
+      try {
+        initialMode = localStorage.getItem(storageKey) || initialMode;
+      } catch {
+        // Use discovery mode when browser storage is unavailable.
+      }
+
+      setMode(initialMode, false);
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          setMode(button.dataset.geometryMode);
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -15,7 +15,7 @@
 .geometry-eyebrow,
 .geometry-section-kicker {
   margin: 0 0 8px;
-  color: #526f60;
+  color: var(--step-color);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -79,8 +79,8 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: #e8efe9;
-  color: #385642;
+  background: color-mix(in srgb, var(--step-color) 45%, white);
+  color: black;
   font-size: 0.82rem;
   font-weight: 700;
 }
